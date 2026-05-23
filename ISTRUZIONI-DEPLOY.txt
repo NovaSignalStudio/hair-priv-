@@ -1,0 +1,16 @@
+HAIR PRIVÉ — VERSIONE ITALIANA PREMIUM
+
+Deploy GitHub Pages:
+1. Carica tutti questi file nella root del repository:
+   - index.html
+   - style.css
+   - script.js
+   - videohero.mp4
+2. Non mettere i file dentro una sottocartella.
+3. Il video hero deve chiamarsi esattamente videohero.mp4.
+
+Note:
+- Il sito è statico puro: nessuna build, nessun npm install, nessun rischio pagina bianca da Vite.
+- Le immagini di galleria sono placeholder editoriali da Unsplash.
+- I dati reali usati: nome, indirizzo, telefono, servizi, orari da listing pubblici.
+- Appena troviamo immagini originali del salone/Instagram ufficiale, sostituiremo i placeholder per renderlo ancora più personalizzato.
